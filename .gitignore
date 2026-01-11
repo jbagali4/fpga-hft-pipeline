@@ -1,0 +1,12 @@
+# Verilator build output
+obj_dir/
+
+# macOS
+.DS_Store
+
+# Editor junk
+.vscode/
+*.swp
+
+# Temporary files
+*.log
